@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-exporter-otlp-proto-grpc
-  version: 1.45.1
+  version: "1.45.3"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_exporter_otlp_proto_grpc-${{ version }}.tar.gz
-  sha256: 3b3dcfbfdcb4e35149fcf309972282054b45228f5c10547d0095d6578510a9a0
+  sha256: 4f81254adc85c63a2119477483c49b1fdaaaa01f42391d6850273bae6424d69f
 
 build:
   number: 0

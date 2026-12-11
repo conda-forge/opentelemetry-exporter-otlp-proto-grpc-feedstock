@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-exporter-otlp-proto-grpc
-  version: "1.45.3"
+  version: "1.46.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,12 +10,12 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_exporter_otlp_proto_grpc-${{ version }}.tar.gz
-  sha256: 4f81254adc85c63a2119477483c49b1fdaaaa01f42391d6850273bae6424d69f
+  sha256: f63596ab0b0558261d32c1d6c0dd0aa79e0fb278f1a0946003e04958e1d1efc7
 
 build:
   number: 0
   noarch: python
-  script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
+  script: ${{ PYTHON }} -m pip install . -vv
 
 requirements:
   host:
@@ -30,7 +30,7 @@ requirements:
     - opentelemetry-proto ${{ version }}.*
     - opentelemetry-sdk ${{ version }}.*
     - opentelemetry-exporter-otlp-proto-common ${{ version }}.*
-    - opentelemetry-exporter-otlp-common ==0.66b3
+    - opentelemetry-exporter-otlp-common ==0.67b1
     - typing_extensions >=4.6.0
 tests:
   - python:

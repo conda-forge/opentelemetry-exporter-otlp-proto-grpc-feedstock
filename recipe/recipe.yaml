@@ -30,7 +30,7 @@ requirements:
     - opentelemetry-proto ${{ version }}.*
     - opentelemetry-sdk ${{ version }}.*
     - opentelemetry-exporter-otlp-proto-common ${{ version }}.*
-    - opentelemetry-exporter-otlp-common ==0.66b2
+    - opentelemetry-exporter-otlp-common ==0.66b3
     - typing_extensions >=4.6.0
 tests:
   - python:
